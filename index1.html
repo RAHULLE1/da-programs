@@ -1,0 +1,36 @@
+import pandas as pd
+import numpy as np
+
+# Step 1: Create original data
+data = {
+    'Math': [85, 90, 78, 92, 88],
+    'Science': [80, 85, 89, 90, 87],
+    'English': [75, 88, 82, 91, 86]
+}
+
+df = pd.DataFrame(data)
+print("Original Data:")
+print(df)
+
+# Step 2: Introduce MCAR (random missing values)
+np.random.seed(1)  # for reproducibility
+missing_rate = 0.2  # 20% missing
+print("\nPredicted values:")
+for xi in x:
+    yi = m * xi + c
+    print(f"x = {xi}, y = {yi:.2f}")
+
+print("\nData after introducing MCAR:")
+print(df)
+
+# Step 3: Detect missing values
+print("\nMissing Values Count:")
+print(df.isnull().sum())
+
+# Step 4: Check missing value positions
+print("\nMissing Value Matrix (True = Missing):")
+print(df.isnull())
+print("\nPredicted values:")
+for xi in x:
+    yi = m * xi + c
+    print(f"x = {xi}, y = {yi:.2f}")
